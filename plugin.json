@@ -1,0 +1,17 @@
+{
+  "name": "fin-project-milestone-billing-wip",
+  "displayName": "Kiểm soát dòng tiền dự án theo mốc nghiệm thu và dở dang (WIP)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-project-milestone-billing-wip",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm soát dòng tiền dự án theo mốc nghiệm thu và dở dang (WIP) - Quản trị tài chính và dòng tiền cho doanh nghiệp làm theo dự án | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-project-milestone-billing-wip cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-project-milestone-billing-wip"
+  ]
+}
